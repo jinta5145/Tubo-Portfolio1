@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apéritivo | Finest Cocktails. Delivered</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Georgia:wght@400;700&family=Open+Sans:wght@400;600;700&display=swap');
+    body { font-family: 'Open Sans', sans-serif; }
+    .serif { font-family: 'Georgia', serif; }
+  </style>
+</head>
+<body class="bg-white">
+  <!-- Navigation -->
+  <nav class="fixed top-0 w-full bg-yellow-400 z-50 shadow-md">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <a href="#" class="serif text-3xl font-bold text-red-900">Apéritivo</a>
+      <ul class="hidden md:flex gap-8 text-sm font-semibold text-gray-800">
+        <li><a href="#cocktails" class="hover:text-red-900">Our Cocktails</a></li>
+        <li><a href="#" class="hover:text-red-900">Order Online</a></li>
+        <li><a href="#about" class="hover:text-red-900">About</a></li>
+        <li><a href="#contact" class="hover:text-red-900">Contact</a></li>
+      </ul>
+      <div class="flex items-center gap-4">
+        <button class="hidden md:block text-xl">🔍</button>
+        <button class="hidden md:block text-xl">🛒</button>
+        <button id="menu" class="md:hidden text-2xl">☰</button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden bg-yellow-400 border-t p-4">
+      <ul class="flex flex-col gap-3 text-sm font-semibold text-gray-800">
+        <li><a href="#cocktails">Our Cocktails</a></li>
+        <li><a href="#">Order Online</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden min-h-screen bg-yellow-400 flex items-center">
+    <!-- Plant leaves background - overlaid on top -->
+    <div class="absolute inset-0 pointer-events-none z-0">
+      <img src="assets/picture plant.avif" alt="" class="w-full h-full object-cover object-left">
+    </div>
+
+    <!-- Content container -->
+    <div class="relative z-10 w-full px-4 py-20">
+      <div class="max-w-7xl mx-auto">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+          <!-- Left side - Large Blue Oval with Cocktail -->
+          <div class="flex justify-center md:justify-start">
+            <div class="w-130 h-180 rounded-full bg-sky-400 flex items-center justify-center overflow-hidden shadow-2xl relative z-20 aspect-square">
+              <img src="assets/Cocktail.jpg" alt="Cocktail" class="w-full h-full object-cover">
+            </div>
+          </div>
+          
+          <!-- Right side content -->
+          <div class="text-center md:text-left space-y-4">
+            <h1 class="serif text-7xl md:text-8xl font-bold text-red-900">Apéritivo</h1>
+            <p class="text-xl font-bold text-gray-800">Finest Cocktails. Delivered</p>
+            <div class="pt-4">
+              <button class="bg-blue-900 text-yellow-400 px-8 py-3 rounded-full font-bold text-lg hover:bg-blue-800 transition">Order Online</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Split Section: Yellow & Blue -->
+  <section class="grid md:grid-cols-2 min-h-screen">
+    <!-- Yellow Left with cocktail images -->
+    
+      <img src="assets/cocktails.avif" alt="Cocktails" class="w-full h-full object-cover">
+    </div>
+
+    <!-- Blue Right with text and image -->
+    <div class="relative overflow-hidden min-h-screen">
+      <!-- Full screen background image -->
+      <img src="assets/handscocktail.jpg" alt="Cocktail in hand" class="absolute inset-0 w-full h-full object-cover">
+      
+      <!-- Gradient overlay -->
+      <div class="absolute inset-0 bg-gradient-to-br from-cyan-600/70 to-blue-900/80"></div>
+      
+      <!-- Content overlay -->
+      <div class="relative z-10 h-full flex items-center justify-center p-12 text-white">
+        <div class="text-center max-w-md space-y-8">
+          <div>
+            <p class="text-2xl font-semibold mb-4">Time for Apéritivo</p>
+            <p class="text-2xl font-light leading-relaxed serif">Expertly crafted with premium spirits and natural ingredients</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cocktail Collections -->
+  <section id="cocktails" class="py-20 px-4 bg-yellow-400">
+    <div class="max-w-7xl mx-auto">
+      <h2 class="serif text-4xl font-bold text-center mb-4 text-gray-800">Cocktail Collections</h2>
+      <p class="text-center text-gray-700 mb-16 text-lg">I'm a paragraph. Click here to add your own text and edit me.</p>
+
+      <div class="grid md:grid-cols-3 gap-12 mb-16">
+        <!-- Oldies Remix -->
+        <div class="flex flex-col items-center">
+          <div class="w-90 h-100 rounded-full overflow-hidden shadow-xl border-8 border-yellow-300 mb-6">
+            <img src="assets/oldiesremix.jpg" alt="Oldies Remix" class="w-full h-full object-cover">
+          </div>
+          <h3 class="serif text-3xl font-bold text-amber-900 mb-2">Oldies Remix</h3>
+          <a href="#" class="text-blue-900 font-bold hover:underline">See All</a>
+        </div>
+
+        <!-- Bitter Galore -->
+        <div class="flex flex-col items-center">
+          <div class="w-90 h-100 rounded-full overflow-hidden shadow-xl border-8 border-yellow-300 mb-6">
+            <img src="assets/bittergalore.jpg" alt="Bitter Galore" class="w-full h-full object-cover">
+          </div>
+          <h3 class="serif text-3xl font-bold text-amber-900 mb-2">Bitter Galore</h3>
+          <a href="#" class="text-blue-900 font-bold hover:underline">See All</a>
+        </div>
+
+        <!-- Floral Fusion -->
+        <div class="flex flex-col items-center">
+          <div class="w-90 h-100 rounded-full overflow-hidden shadow-xl border-8 border-yellow-300 mb-6">
+            <img src="assets/cherryblossomcocktail.jpg" alt="Floral Fusion" class="w-full h-full object-cover">
+          </div>
+          <h3 class="serif text-3xl font-bold text-amber-900 mb-2">Floral Fusion</h3>
+          <a href="#" class="text-blue-900 font-bold hover:underline">See All</a>
+        </div>
+      </div>
+
+     
+  </section>
+
+  <!-- Apéritivo with Friends -->
+  <section id="about" class="py-20 px-4 bg-yellow-400">
+    <div class="max-w-4xl mx-auto text-center">
+      <!-- Badge -->
+      <div class="flex justify-center mb-8">
+        <div class="w-32 h-32 rounded-full border-4 border-blue-900 flex items-center justify-center bg-white">
+          <span class="text-4xl">🍹</span>
+        </div>
+      </div>
+      <h2 class="serif text-4xl font-bold text-gray-800 mb-6">Apéritivo with Friends</h2>
+      <p class="text-gray-700 text-lg leading-relaxed mb-8 max-w-2xl mx-auto">I'm a paragraph. Click here to add your own text and edit me. I'm a great place for you to tell a story and let your users know a little more about you.</p>
+      <button class="bg-blue-900 text-white px-8 py-3 rounded-full font-bold hover:bg-blue-800">Read More</button>
+    </div>
+  </section>
+
+  <!-- Cocktail Display Section -->
+  <section class=" bg-yellow-400">
+    <div class="max-w-11xl mx-auto">
+      <img src="assets/cocktailsandwine.jpg" alt="Premium Cocktails" class="w-full rounded-lg shadow-xl">
+    </div>
+  </section>
+
+  <!-- It's Cocktail O'clock -->
+  <section class="py-20 px-4 bg-yellow-400">
+    <div class="max-w-7xl mx-auto">
+      <h2 class="text-center text-2xl font-semibold text-gray-800 mb-16">It's Cocktail O'clock</h2>
+      <div class="grid md:grid-cols-3 gap-12">
+        <div class="text-center">
+          <div class="w-24 h-24 rounded-full border-4 border-blue-900 mx-auto mb-6 flex items-center justify-center bg-white text-4xl">
+            🍸
+          </div>
+          <h3 class="font-bold text-lg text-blue-900 mb-3">Choose Your Mix</h3>
+          <p class="text-gray-700">I'm a paragraph. Click here to add your own text and edit me.</p>
+        </div>
+        <div class="text-center">
+          <div class="w-24 h-24 rounded-full border-4 border-blue-900 mx-auto mb-6 flex items-center justify-center bg-white text-4xl">
+            🛒
+          </div>
+          <h3 class="font-bold text-lg text-blue-900 mb-3">Place Your Order</h3>
+          <p class="text-gray-700">I'm a paragraph. Click here to add your own text and edit me.</p>
+        </div>
+        <div class="text-center">
+          <div class="w-24 h-24 rounded-full border-4 border-blue-900 mx-auto mb-6 flex items-center justify-center bg-white text-4xl">
+            🧊
+          </div>
+          <h3 class="font-bold text-lg text-blue-900 mb-3">Add the Ice</h3>
+          <p class="text-gray-700">I'm a paragraph. Click here to add your own text and edit me.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bottles Section -->
+  <section class="py-0 bg-blue-900 h-64">
+    <img src="assets/bottles.jpg" alt="Spirit Bottles" class="w-full h-full object-cover">
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact" class="bg-slate-900 text-yellow-400 py-16 px-4">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid md:grid-cols-3 gap-12 mb-12">
+        <div>
+          <h4 class="font-bold text-lg mb-4 text-white">Contact</h4>
+          <p class="text-sm mb-2">info@mysite.com</p>
+          <p class="text-sm mb-4">123-456-7890</p>
+          <p class="text-sm">500 Terry Francine Street<br>San Francisco, CA 94158</p>
+        </div>
+        <div class="text-center">
+          <h4 class="serif text-3xl font-bold text-yellow-400 mb-4">Apéritivo</h4>
+          <p class="text-sm">Facebook • Twitter • Instagram</p>
+        </div>
+        <div>
+          <h4 class="font-bold text-lg mb-4 text-white">Service</h4>
+          <p class="text-sm mb-2">Same-Day delivery<br>All over San Francisco</p>
+          <p class="text-sm">Mon - Fri: 11am - 10pm<br>Sat - Sun: 11am - 12am</p>
+        </div>
+      </div>
+      <div class="border-t border-yellow-400/30 pt-8 text-center">
+        <p class="text-sm">©2035 by Apéritivo. Powered and secured by <a href="https://www.wix.com" class="underline hover:text-yellow-300">Wix</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
